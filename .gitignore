@@ -1,0 +1,22 @@
+# Compiled files
+*.class
+bin/
+out/
+target/
+
+# VS Code
+.vscode/
+
+# IntelliJ / Eclipse (olur da kullanırsan)
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
